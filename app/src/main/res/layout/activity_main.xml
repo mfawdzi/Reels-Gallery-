@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/pager"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <TextView
+        android:id="@+id/counter"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_margin="16dp" android:textColor="#EFEADF"
+        android:textSize="16sp" android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/gate"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@android:color/black" android:gravity="center"
+        android:orientation="vertical" android:padding="32dp" android:visibility="gone">
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:textColor="#EFEADF" android:textSize="18sp" />
+        <Button
+            android:id="@+id/grant"
+            android:layout_width="wrap_content" android:layout_height="56dp"
+            android:layout_marginTop="24dp" android:paddingHorizontal="28dp" />
+    </LinearLayout>
+</FrameLayout>
